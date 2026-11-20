@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added support for PIE packages in the platform extension builder. ([#1034](https://github.com/heroku/heroku-buildpack-php/pull/1034))
+
 
 ## [v304] - 2026-12-17
 
