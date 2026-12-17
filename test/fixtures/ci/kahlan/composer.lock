@@ -9,23 +9,23 @@
     "packages-dev": [
         {
             "name": "kahlan/kahlan",
-            "version": "6.0.2",
+            "version": "6.1.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kahlan/kahlan.git",
-                "reference": "2cb353e5faa505328bef00abcc1eb5f82790ff20"
+                "reference": "e30c6fc714c6e51e45e185ca399427951ed9a5a1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kahlan/kahlan/zipball/2cb353e5faa505328bef00abcc1eb5f82790ff20",
-                "reference": "2cb353e5faa505328bef00abcc1eb5f82790ff20",
+                "url": "https://api.github.com/repos/kahlan/kahlan/zipball/e30c6fc714c6e51e45e185ca399427951ed9a5a1",
+                "reference": "e30c6fc714c6e51e45e185ca399427951ed9a5a1",
                 "shasum": ""
             },
             "require": {
                 "php": ">=7.4"
             },
             "require-dev": {
-                "rector/rector": "^2.0",
+                "rector/rector": "^2.5",
                 "squizlabs/php_codesniffer": "^3.10.1"
             },
             "bin": [
@@ -62,9 +62,10 @@
             ],
             "support": {
                 "issues": "https://github.com/kahlan/kahlan/issues",
-                "source": "https://github.com/kahlan/kahlan/tree/6.0.2"
+                "source": "https://github.com/kahlan/kahlan/tree/6.1.3"
             },
-            "time": "2025-02-22T16:04:53+00:00"
+            "time": "2026-10-13T04:52:52+00:00",
+            "published-time": "2026-10-13T04:53:36+00:00"
         }
     ],
     "aliases": [],
@@ -76,5 +77,5 @@
         "php": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.11.0"
 }

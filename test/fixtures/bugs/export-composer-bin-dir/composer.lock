@@ -91,7 +91,9 @@
                 "issues": "https://github.com/atoum/atoum/issues",
                 "source": "https://github.com/atoum/atoum/tree/4.4.1"
             },
-            "time": "2025-10-14T16:50:36+00:00"
+            "abandoned": true,
+            "time": "2025-10-14T16:50:36+00:00",
+            "published-time": "2025-10-14T16:52:06+00:00"
         }
     ],
     "packages-dev": [],
@@ -102,5 +104,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.11.0"
 }
