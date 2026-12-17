@@ -6,6 +6,28 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added PHP 8.2.37. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Added PHP 8.3.38. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Added PHP 8.4.29. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Added PHP 8.5.14. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Added `ext-amqp` 2.3.0. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Added `ext-blackfire` 2026.12.2. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Added `ext-event` 4.0.2. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Added `ext-grpc` 1.86.1. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Added `ext-mongodb` 2.6.0. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Added `ext-newrelic` 12.15.0.45. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Added `ext-phalcon` 5.24.1. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+
+### Changed
+
+- Updated `apache` to 2.4.72. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Updated `blackfire` to 2026.12.1. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Updated `composer` 2.2 to 2.2.34. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Updated `composer` 2.11 to 2.11.4. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Updated `nginx` to 1.30.9. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
+- Use Composer 2.11 for bootstrapping, so that `composer.lock` files using `config.policy` are no longer incorrectly reported as out of date. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
 
 ## [v303] - 2026-11-19
 
