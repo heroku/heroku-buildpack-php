@@ -6,7 +6,7 @@ env:
   dst_path_suffix: "-stable/"
   # ensure these are in sync with other relevant action/workflow yml files
   setup_php_php_version: "8.4"
-  setup_php_composer_version: "2.9"
+  setup_php_composer_version: "2.11"
 
 on:
   workflow_dispatch:
