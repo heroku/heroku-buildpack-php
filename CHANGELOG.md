@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+
+## [v304] - 2026-12-17
+
 ### Added
 
 - Added PHP 8.2.37. ([#1038](https://github.com/heroku/heroku-buildpack-php/pull/1038))
@@ -3447,7 +3450,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Auto-set and follow (but not enable, for now) the FPM slowlog [David Zuelke]
 
-[unreleased]: https://github.com/heroku/heroku-buildpack-php/compare/v303...main
+[unreleased]: https://github.com/heroku/heroku-buildpack-php/compare/v304...main
+[v304]: https://github.com/heroku/heroku-buildpack-php/compare/v303...v304
 [v303]: https://github.com/heroku/heroku-buildpack-php/compare/v302...v303
 [v302]: https://github.com/heroku/heroku-buildpack-php/compare/v301...v302
 [v301]: https://github.com/heroku/heroku-buildpack-php/compare/v300...v301
