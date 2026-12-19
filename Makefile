@@ -8,7 +8,7 @@
 
 .PHONY: lint-scripts run
 
-STACK ?= heroku-24
+STACK ?= heroku-26
 FIXTURE ?= test/fixtures/default
 # Allow overriding the exit code in CI, so we can test bin/report works for failing builds.
 COMPILE_FAILURE_EXIT_CODE ?= 1
